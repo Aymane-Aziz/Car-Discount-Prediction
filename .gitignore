@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Local inputs, model artifacts, and credentials.
+/data/
+/outputs/
+/catboost_info/
+.env
+.env.*
+!.env.example
