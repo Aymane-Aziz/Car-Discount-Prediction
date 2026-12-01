@@ -7,7 +7,7 @@ __pycache__/
 # Local inputs, model artifacts, and credentials.
 /data/
 /outputs/
-/catboost_info/
 .env
 .env.*
 !.env.example
+.vibe-wise
